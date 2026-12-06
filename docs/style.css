@@ -1,0 +1,7 @@
+body { margin: 0; background: #070b14; color: #f6f0e4; font: 18px/1.65 Georgia, 'Times New Roman', serif; }
+main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+h1 { font-weight: normal; letter-spacing: .18em; color: #dcb76e; margin: 0 0 8px; }
+h2 { font-weight: normal; color: #dcb76e; margin-top: 2.2em; font-size: 1.15em; letter-spacing: .04em; }
+a { color: #dcb76e; }
+.sub { color: rgba(246, 240, 228, .75); margin-top: 0; }
+footer { margin-top: 3em; font-size: .85em; color: rgba(246, 240, 228, .6); }
